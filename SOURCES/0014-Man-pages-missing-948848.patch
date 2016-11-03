@@ -1,6 +1,23 @@
-diff -urpN os-prober-1.58/linux-boot-prober.1.man os-prober-1.58/linux-boot-prober.1
---- os-prober-1.58/linux-boot-prober.1.man	2014-01-20 15:52:00.354946125 -0500
-+++ os-prober-1.58/linux-boot-prober.1	2014-01-20 15:55:18.736367600 -0500
+From 5ba6fa3dd7d3065c12a26e217760ae52a67a277e Mon Sep 17 00:00:00 2001
+From: Peter Jones <pjones@redhat.com>
+Date: Mon, 20 Jan 2014 16:01:05 -0500
+Subject: [PATCH 14/18] Man pages missing (#948848)
+
+Added man pages for os-prober and linux-boot-prober.
+
+Resolves: rhbz#948848
+---
+ linux-boot-prober.1 | 27 +++++++++++++++++++++++++++
+ os-prober.1         | 24 ++++++++++++++++++++++++
+ 2 files changed, 51 insertions(+)
+ create mode 100644 linux-boot-prober.1
+ create mode 100644 os-prober.1
+
+diff --git a/linux-boot-prober.1 b/linux-boot-prober.1
+new file mode 100644
+index 0000000..4818c85
+--- /dev/null
++++ b/linux-boot-prober.1
 @@ -0,0 +1,27 @@
 +.TH linux-boot-prober 1 "20 Jan 2014" "linux-boot-prober"
 +.SH "NAME"
@@ -29,9 +46,11 @@ diff -urpN os-prober-1.58/linux-boot-prober.1.man os-prober-1.58/linux-boot-prob
 +.SH "SEE ALSO"
 +.PP
 +\fBos-prober\fR(1)
-diff -urpN os-prober-1.58/os-prober.1.man os-prober-1.58/os-prober.1
---- os-prober-1.58/os-prober.1.man	2014-01-20 15:52:04.503934030 -0500
-+++ os-prober-1.58/os-prober.1	2014-01-20 15:57:15.300026922 -0500
+diff --git a/os-prober.1 b/os-prober.1
+new file mode 100644
+index 0000000..8a8b6ff
+--- /dev/null
++++ b/os-prober.1
 @@ -0,0 +1,24 @@
 +.TH os-prober 1 "20 Jan 2014" "os-prober"
 +.SH "NAME"
@@ -57,3 +76,6 @@ diff -urpN os-prober-1.58/os-prober.1.man os-prober-1.58/os-prober.1
 +.SH "SEE ALSO"
 +.PP
 +\fBlinux-boot-prober\fR(1)
+-- 
+2.5.5
+
